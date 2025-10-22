@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<!--Cabecera-->
+
+<head> <!--Ubicación de los enlaces de la página-->
+    <meta charset="utf-8">
+    <meta name="description" content="Mi primera página web">
+    <mane nane="viewport" content="widht-device-widht, initial-scale=1.0">
+        <title>Noticias</title>
+        <link rel="stylesheet" href="css/estilos.css">
+        <!--Cuerpo, lo visible en la página-->
+
+<body>
+    <!--Estructura semántica <header>-->
+    <header>
+        <img src="img/logo-trans.png" alt="Logotipo del restaurante" class="logo">
+        <!-- toggle oculto -->
+         
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+        <nav>
+            <!-- Etiqueta para indicar que es un menú de navegación-->
+            <ul class="ul">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="recetas.html">Recetas</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="utensilios.html">Utensilios</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Tema principal de la página,main:etiqueta semántica-->
+    <main>
+        <div> <!--Usado <div> para separar contenedor-->
+            <video class="video" autoplay muted playsinline loop>
+                <source src="videos/cocinero.mp4" type="video/mp4">
+                tu navegador no soporta el elemento de video.
+            </video>
+        </div>
+        <!--Etiqueta semántica para separar-->
+        <section>
+            <h1 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-size: 4rem;font-style:italic brown;
+            text-align: center;">
+                Estrella Michelín</h1>
+            <!--Usé div para separar h1 de h2-->
+            <div class="anchomax">
+                <h2 style="font-style: italic;
+                color: antiquewhite;font-size: 28px;">Los cocineros españoles más premiados y famosos con la Estrella
+                    Michelín</h2>
+                <p>Los chef más famosos y creativos de la gastronomía española y reconocidos con el
+                    mayor
+                    premio de la cocina</p>
+            </div>
+        </section>
+        <div class="row-noticias">
+            <!--Etiqueta semántica-->
+            <article>
+                <img src="img/pedro-subijana.png" alt="Pedro Subijana">
+                <h3 class="h3">Pedro Subijana</h3>
+                <p style="width: auto;font-style: italic;font-size: 18px;color: blanchedalmond;text-decoration: wavy;">
+                    La Guía Michelín le concedió la primera estrella y en 1983, la segunda. En 1984 la
+                    revista Club de Gourmets le dio el premio al Mejor Cocinero del año.Un gran cocinero con carisma.
+                </p>
+                <p class="ali-derecha"><a href="https://canalcocina.es/cocinero/pedro-subijana"
+                        title="Pedro Subijana">Seguir Leyendo</a></p>
+            </article>
+            <!--Etiqueta semántica-->
+            <article>
+                <img src="img/jordi-cruz.png" alt="Jordi Cruz">
+                <h3 class="h3">Jordi Cruz</h3>
+                <p style="width: auto;font-style: italic;font-size: 18px;color: blanchedalmond;text-decoration: wavy;">
+                    Comenzó a trabajar en el restaurante Estany Clar, donde recibió su primera estrella Michelin
+                    en noviembre de 2004 con tan solo 26 años siendo el chaf más joven de toda españa.Desde
+                    2013 es jurado del programa de televisión MasterChef.</p>
+                <p><a href="https://es.wikipedia.org/wiki/Jordi_Cruz_Mas" title="Jordi Cruz">Seguir Leyendo</a></p>
+            </article>
+            <!--Etiqueta semántica-->
+            <article>
+                <img src="img/martin-berasategui.png" alt="Martín berasategui">
+                <h3 class="h3">Martín berasategui</h3>
+                <p style="width: auto;font-style: italic;font-size: 18px;color: blanchedalmond;text-decoration: wavy;">
+                    Se quedó a cargo del Bodegón Alejandro, que recibió su primera estrella Michelin en 1986.En
+                    1993 abrió su primer restaurante, "Martín Berasategui", en Lasarte-Oria. En tres años, el
+                    local recibió dos estrellas Michelin</p>
+                <p><a href="https://es.wikipedia.org/wiki/Mart%C3%ADn_Berasategui" title="Martín Berasategui">Seguir
+                    Leyendo</a></p>
+        </div>
+    </main>
+    </header>
+</body>
+</html>

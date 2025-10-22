@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<!--Cabecera-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utensilios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<!--Cuerpo-->
+
+<body>
+    <!--Etiqueta semántica header-->
+    <header>
+        <img src="img/logo-trans.png" alt="Logotipo del restaurante" class="logo">
+        <nav> <!--Etiqueta semática nav-->
+            <!-- Etiqueta para indicar que es un menú de navegación-->
+            <ul class="ul">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="recetas.html">Recetas</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="utensilios.html">Utensilios</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main> <!--Etiqueta semántica main-->
+        <section class="page-header"><!--Título Principal-->
+            <h1 class="titulo-utensilios">Utensilios de Cocina Profesional</h1>
+            <p class="parrafo">Descubre las herramientas esenciales que hacen posible la magia en un restaurante y te
+                deja con ganas de volver.</p>
+            <!--Utilizo <div> para separlo y poder aplicar clase, esto es la cinta de imágenes-->
+            <div class="cinta">
+                <img src="img/cuchillo-chef.jpg" alt="Cuchillo de chef">
+                <img src="img/sartenes.jpg" alt="Sartén">
+                <img src="img/horno.jpg" alt="Horno">
+                <img src="img/utensilios-varios.png" alt="Utensilios">
+                <img src="img/utensilios-.jpg" alt="Espátula">
+                <img src="img/colador-.jpg" alt="Colador">
+                <img src="img/fork-149488_640.png" alt="Forqueta">
+                <img src="img/utensilios-varios.png" alt="Varios utensilios">
+                <img src="img/electrodomesticos.png" alt="Electrodomésticos">
+                <img src="img/lavavajillas.jpg" alt="Lavavajillas">
+                <img src="img/olla.png" alt="Olla">
+            </div>
+        </section>
+        <!--Voy a usar div para envolver al <h2> y aplicar class-->
+        <div>
+            <h2 class="articulo h2">Electrodomésticos</h2>
+            <p class="articulo p">Los electrodomésticos industriales deben mantenerse en buenas condiciones: de
+                matenimiento mecánico y
+                limpieza por sobre todas las cosas.El mantemimiento debe realizarse siguiendo protocólos específicos y
+                con
+                fabricantes.
+            </p>
+        </div>
+        <section class="articulo">
+            <!--Uso otro div para introducir article y aplicar clase-->
+            <div class="contenedor-articulos">
+                <article><!--Imagen 1 del article-->
+                    <img src="img/electro.jpg" alt="electrodomesticos">
+                    <h3>Electrodomésticos Industriales</h3>
+                    <p>Pueden ser de muchíma ayuda si se cuenta con una gran variedad y buena calidad de estos productos
+                        que
+                        facilitan la labor en este rubro.
+                        Hay una gran variedad de marcas en el mercado, todo depende del gusto y las proridades del
+                        empresario.
+                    </p>
+                    <p>
+                        <a href="#electrodomesticos" title="Seguir leyendo">Seguir Leyendo</a>
+                    </p>
+                </article>
+                <article><!--Imagen 2 del article-->
+                    <img src="img/utensilios-varios.png" alt="utencilios de cocina">
+                    <h3>Utensilios de cocina básicos en un restaurante</h3>
+                    <p>En una cocina profesional, los utensilios de cocina son herramientas esenciales para preparar los
+                        alimentos de manera rápida, segura y eficiente. A diferencia de una cocina casera, los
+                        restaurantes
+                        requieren utensilios duraderos, resistentes al uso constante y diseñados para trabajos
+                        intensivos. A
+                        continuación, se presentan los utensilios básicos que no pueden faltar en la cocina de un
+                        restaurante.</p>
+                    <p>
+                        <a href="#utensilios-cocina" title="Seguir Leyendo">Seguir Leyendo</a>
+                    </p>
+                </article>
+                <article><!--Imagen 3 del article.-->
+                    <img src="img/utensilios-mesa.jpg" alt="utensilios-servir">
+                    <h3>Utensilios de servicios en el comedor de un restaurante</h3>
+                    <p>La experiencia del cliente en un restaurante no depende solo de la comida, sino también del
+                        ambiente,
+                        la atención y los utensilios utilizados durante el servicio. Los utensilios de comedor cumplen
+                        una
+                        función práctica y estética, ya que influyen en la comodidad, la higiene y la presentación de
+                        los
+                        alimentos. En este artículo veremos cuáles son los utensilios más comunes que se utilizan en el
+                        área
+                        de servicio de un restaurante y cuál es su importancia.</p>
+                    <p>
+                        <a href="#utensilios-servir" title="Seguir Leyendo">Seguir Leyendo</a>
+                    </p>
+                </article>
+            </div>
+        </section><!--Información detallada de los artículos-->
+        <section class="contenido-detallado">
+            <h2 id="electrodomesticos">Electrodomésticos Industriales</h2>
+            <ul>
+                <li><strong>Horno de convección:</strong> Ideal para cocción uniforme.</li>
+                <li><strong>Freidora industrial:</strong> Capacidad alta para frituras.</li>
+                <li><strong>Refrigerador vertical:</strong> Conservación de alimentos a gran escala.</li>
+                <li><strong>Lavavajillas industrial:</strong> Ahorra tiempo y agua.</li>
+                <li><strong>Procesador de alimentos:</strong> Para cortar, picar, mezclar rápidamente.</li>
+            </ul>
+        </section> <!--Información detallada de los artículos-->
+
+        <section class="contenido-detallado" id="utensilios-cocina">
+            <h2>Utensilios de cocina básicos en un restaurante</h2>
+            <p>
+                En una cocina profesional, los utensilios son herramientas esenciales que permiten a los chefs y
+                cocineros trabajar con rapidez, precisión y seguridad. La elección de utensilios de calidad también
+                ayuda a mantener estándares de higiene y productividad.
+            </p>
+            <ul>
+                <li><strong>Cuchillos profesionales:</strong> De chef, deshuesador, pelador, etc.</li>
+                <li><strong>Tablas de cortar:</strong> De distintos colores para evitar contaminación cruzada.</li>
+                <li><strong>Cacerolas y sartenes:</strong> Resistentes y de distintos tamaños.</li>
+                <li><strong>Espátulas y cucharones:</strong> Ideales para manipular ingredientes en cocción.</li>
+                <li><strong>Coladores y batidores:</strong> Para procesos más específicos.</li>
+            </ul>
+        </section> <!--Información detallada de los artículos-->
+
+        <section class="contenido-detallado" id="utensilios-servir">
+            <h2>Utensilios de servicios en el comedor de un restaurante</h2>
+            <p>
+                La experiencia del cliente en un restaurante no depende solo de la comida, sino también del ambiente,
+                la atención y los utensilios utilizados durante el servicio. Los utensilios de comedor cumplen una
+                función práctica y estética, ya que influyen en la comodidad, la higiene y la presentación de los
+                alimentos.
+            </p>
+            <p>
+                A continuación, algunos utensilios comunes y su importancia:
+            </p>
+            <ul>
+                <li><strong>Cubertería:</strong> Cuchillos, tenedores y cucharas de buena calidad y diseño.</li>
+                <li><strong>Platos y fuentes:</strong> Variedad para distintos tipos de platos y presentaciones.</li>
+                <li><strong>Vajilla:</strong> Copas, vasos y tazas adecuadas para cada bebida.</li>
+                <li><strong>Servilletas:</strong> Preferiblemente de tela para mayor elegancia y comodidad.</li>
+                <li><strong>Pinzas y utensilios de servicio:</strong> Facilitan la manipulación higiénica de alimentos.
+                </li>
+            </ul>
+        </section>
+    </main>
+    </main>
+</body>
+</html>

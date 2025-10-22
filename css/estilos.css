@@ -1,0 +1,1157 @@
+/*Autora:Gladys Salomón
+  Curso:Curso a distancia de Lenguaje de Marca y Sistema de Gestión de Servicios.
+  Unidad: 1 correspondiente a la tares Evaluativa 2, elaboración de páginas web.*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+:root {
+  --claro1: rgb(208 210 210);
+  --claro2: #eecccc;
+  --claro3: rgb(243, 231, 240);
+  --claro4: rgb(231 152 211);
+  --claro5: #f065a8;
+  --claro6: rgb(245 180 230);
+  --claro7: rgb(208 240 240);
+  --claro8: #a7869a;
+  --claro9: aquamarine;
+  --claro10: antiquewhite;
+
+  --oscuro1: #7a0b55;
+  --oscuro2: #8a466e;
+  --oscuro3: rgba(0, 0, 0, 0.3);
+  --oscuro4: #d63384;
+  --acent1: #cad401;
+  --trans1: rgba(66 148 30 / 0.5);
+  --trans2: #007bff;
+  --trans3: #ff0000;
+  --bordes1: rgb(180, 60, 150);
+  --bordes2: rgb(177, 111, 240);
+  --sombras: rgba(224, 111, 111, 0.2);
+  --tipo1: "Oswald", sans-serif;
+  --tipo2: "Montserrat", sans-serif;
+}
+
+/*todo el body tendrá cero padding y margin*/
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  /*Propiedad que no se ha dado en los apuntes,es para que al hacer scroll sea suave y no brusco con una transition*/
+  background-color: var(--claro8);
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/*La zona de navegación donde está el logo de la empresa y los menús*/
+header {
+  background-color: var(--claro6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 230px;
+  margin-bottom: 0px;
+  width: 100%;
+}
+
+/*Esto es como se organiza los elementos dentro de la zona de navegación*/
+nav {
+  width: 100%;
+  box-sizing: border-box;
+  gap: 50rem;
+  margin: 0px;
+  padding: 0px;
+  border-radius: 2px;
+}
+
+/*Logo del restaurante*/
+.logo {
+  width: 230px;
+  height: 230px;
+  margin-left: 30px;
+  border: 2px solid var(--oscuro2);
+  border-radius: 60%;
+  overflow: hidden;
+  display: block;
+  object-fit: cover;
+  box-sizing: border-box;
+  opacity: 0;
+  /*animación al abrir el sitio*/
+  transform: scale(0.9);
+  animation: aparecerLogo 1s ease-out forwards;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  /* crece un 10% */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  /* sombra para destacar */
+}
+
+@keyframes aparecerLogo {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  /*Más animación,mover al pasar el mouse*/
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+/*darle formato a todo lo que está en nav , específicamente a la <ul>*/
+nav,
+link,
+ul {
+  color: var(--claro3);
+  border-radius: 10px;
+}
+
+.hero {
+  background-image: url(../img/fondo-fresa.png);
+  background-image: url(../img/pollo-cubito.png);
+  background-image: url(../img/mesa.jpg);
+  background-image: url(../img/asado.png);
+  background-image: url(../img/sushi.png);
+  background-size: cover;
+  background-color: var(--claro3);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 200px;
+  background-position: 45%;
+  /*Animación para los menús,pág,principal y lista de recetas.*/
+}
+
+.animada {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Efecto al pasar el mouse */
+.animada:hover {
+  transform: scale(1.08) rotate(1deg);
+  box-shadow: 0 8px 20px var(--oscuro3);
+}
+
+.fresa {
+  display: flex;
+  width: 100%;
+  height: 300px;
+  background-color: var(--claro3);
+}
+
+.fresa img {
+  flex: 1 1 auto;
+  /* Hace que todas crezcan igual */
+  height: 100%;
+  object-fit: cover;
+  /* Evita que se deformen */
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.fresa {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.img-float {
+  float: left;
+  width: 500px;
+  /* Podés ajustar el tamaño según tu diseño */
+  height: auto;
+  margin-right: 20px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.presentacion::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.presentacion p {
+  text-align: justify;
+  font-size: 30px;
+  line-height: 1.6;
+}
+
+/*Título principal de pagina web*/
+.h1-bienvenido {
+  font-family: var(--tipo2);
+  font-size: 3rem;
+  font-style: italic;
+  margin: 5px 10px 0px 15px;
+  padding-left: 40px;
+  letter-spacing: 1px;
+}
+
+/*Párrafo de la presentación*/
+.parrafo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  font-size: 2rem;
+  font-style: italic;
+  margin: 3px 10px 5px 10px;
+}
+
+/*Menú*/
+.ul {
+  margin: 2px;
+  margin-left: 35px;
+  padding: 0px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  column-gap: 120px;
+  font-family: sans-serif;
+  font-size: x-large;
+  /*Menú,enlace*/
+}
+
+.menu a {
+  text-decoration: none;
+}
+
+/*lista , donde están los menús*/
+li {
+  background-color: var(--claro6);
+  text-decoration: none;
+  font-family: var(--tipo2);
+  border-radius: 8px;
+  border: 2px solid var(--oscuro1);
+  /* Bordes redondeados */
+  padding: 10px 15px;
+  /* Espacio interno */
+  box-shadow: 0 1px 3px var(--sombras);
+  /* Sombra suave*/
+  transition: background-color 0.5s ease;
+  /* Para animar el hover */
+}
+
+/*Animación de los menús */
+li:hover {
+  background-color: var(--claro5);
+  /* Color al pasar el mouse */
+  border-color: var(--bordes);
+  /* También cambia el color del borde */
+}
+
+/*El ancho más usado en la hoja*/
+.anchomax {
+  width: 60%;
+  max-width: 1240px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+/*Fotos de la zona de header de la web-principal*/
+.section1 {
+  background-color: var(--claro6);
+  width: 120rem;
+  height: 40rem;
+  display: flex;
+  row-gap: 0px;
+  justify-content: space-between;
+  margin: 0px;
+  padding: 0px;
+}
+
+/*Receta*/
+/*Caja donde va a estar section dela página Receta, al clicar a imagen te lleva a páginas externa*/
+
+.body>section>div>ul.colmn {
+  display: block;
+  list-style: none;
+  flex-direction: column;
+  justify-content: center;
+  justify-items: flex-start;
+  -ms-flex-item-align: auto;
+  position: absolute;
+  padding: 0rem;
+  height: auto;
+}
+
+.ul-receta {
+  display: inline;
+  text-align: center;
+  font-family: var(--tipo2);
+  font-size: x-large;
+  margin-left: 35px;
+}
+
+.li-receta {
+  display: flex;
+  align-items: center;
+  padding-bottom: 1px 1px 1px 1px 5px;
+  margin: 0px 0px 20px 60px;
+  width: 800px;
+  background-color: var(--claro8);
+}
+
+/*Aplicar al contenedor de párrafo*/
+.contenedor-p {
+  text-indent: 2%;
+  margin: 0px;
+  display: block;
+  align-content: center;
+  font-family: var(--tipo2);
+}
+
+/*Imágenes incrustadas en el contenedor de recetas*/
+.img-receta {
+  display: block;
+  gap: 10%;
+  max-width: 200px;
+  margin: 8px 5px 10px 0PX;
+  background-color: #f3d3e7;
+  border-radius: 8px;
+  background-color: var(--claro9);
+}
+
+.section-receta img {
+  width: 25rem;
+  height: auto;
+  border-radius: 2rem;
+  box-shadow: 0 2rem 5rem var(--sombras);
+  background-color: var(--claro9);
+}
+
+.header-receta {
+  display: flex;
+  width: 50px;
+  margin-top: 0rem;
+  background-image: url(../img/mesa.jpg);
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #666;
+  background-color: var(--claro9);
+  display: block;
+  align-items: flex-end;
+}
+
+/*Transition para recetas*/
+.section-receta a:hover {
+  color: var(--trans2);
+}
+
+/*Desde Aquí Utensilios profesionales*/
+.cinta {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px;
+  background: var(--claro2);
+}
+
+.sidebar {
+  display: flex;
+  align-items: flex-end;
+  padding: 10px;
+  max-width: 250px;
+  font-family: sans-serif;
+  margin: 5rem;
+
+}
+
+.sidebar h3 {
+  margin-top: 10px;
+  margin: 10px;
+
+}
+
+.sidebar ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+  padding-left: 5px;
+}
+
+.sidebar li {
+  margin-bottom: 8px;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+.titulo-utensilios {
+  justify-content: center;
+  font-size: 45px;
+  font-family: var(--tipo2);
+  font-style: italic;
+  color: var(--oscuro1);
+  text-align: center;
+  display: block;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.contenido-detallado {
+  background-color: #fff;
+  /* fondo blanco limpio */
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 900px;
+  margin: 40px auto;
+  /* centrado horizontal */
+  color: #333;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Ajustamos párrafos y listas solo dentro de este contenedor */
+.contenido-detallado p,
+.contenido-detallado ul,
+.contenido-detallado li {
+  margin-bottom: 1em;
+  font-weight: normal;
+  /* evita heredar negritas extra */
+  list-style: disc inside;
+  color: #333;
+}
+
+/* Solo negritas semánticas */
+.contenido-detallado strong {
+  font-weight: bold;
+  color: #0066cc;
+}
+
+/*imágenes de la cinta simulando un rollo de película*/
+.cinta img {
+  height: 150px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.card {
+  background: var(--claro6);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px var(--sombras);
+  text-align: center;
+  padding: 20px;
+}
+
+.card img {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.articulo {
+  background-color: #fff;
+  max-width: 950px;
+  margin: 12px auto;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px var(--sombras);
+}
+
+.articulo p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.h3 {
+  display: flex;
+  align-items: center !important;
+  font-family: var(--tipo2);
+  font-style: italic;
+  color: var(--claro2);
+  font-size: 25px;
+  margin-right: 20px !important
+}
+
+/* FLEXBOX para mostrar los artículos en fila */
+.contenedor-articulos {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 5px;
+  text-align: center;
+}
+
+/* Cada artículo individual */
+.contenedor-articulos article {
+  background-color: var(--claro2);
+  width: 300px;
+  /* Tamaño fijo */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px var(--sombras);
+  box-sizing: border-box;
+  text-align: center;
+  border: 2.5px dotted var(--oscuro1);
+}
+
+.titulo-articulo {
+  text-align: center;
+}
+
+/* Imágenes dentro del artículo */
+.contenedor-articulos article img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Botón de enlace */
+.contenedor-articulos article a {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: var(--claro1);
+  color: var(--oscuro1);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+/*Animación para Articulo*/
+.contenedor-articulos article a:hover {
+  background-color: var(--claro4);
+}
+
+/*Article imágenes*/
+.articulo img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+
+/*Bloque, seguir leyendo con check,enlace*/
+.seguir-leyendo {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+/*Animación al tocar con el ratón*/
+.seguir-leyendo:hover {
+  background-color: var(--claro5);
+}
+
+/* desde aquí FOOTER*/
+/*Animación redes sociales*/
+.footer-redes a:hover {
+  color: var(--trans3);
+}
+
+/*Ïconos de las principales redes sociales con el enlace en las web de cada uno*/
+.social-icons a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: var(--claro10);
+  font-size: 24px;
+}
+
+/*Quitar estilos heredados*/
+.política {
+  background: none !important;
+  border-radius: 0 !important;
+  transition: none !important;
+  list-style: none;
+  padding: 30px;
+  margin: 5px;
+  display: flex;
+  gap: 20px;
+}
+
+/*darle forma visual al formulario*/
+.form.input {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid var(--claro8);
+  border-radius: 8px;
+  background-color: var(--claro2);
+  box-sizing: border-box;
+}
+
+/*footer container*/
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: var(--claro5);
+}
+
+/*Poner trasparente el footer*/
+footer {
+  background-color: transparent;
+  /* No color general */
+  padding: 20px;
+  text-align: center;
+}
+
+/*------------------------FIN------------------*/
+/*Empieza  web-Noticias*/
+.margin-padding {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Multimedia en el apartado Noticias*/
+.video {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 90%;
+  margin-top: 0px;
+}
+
+/*contenido principal*/
+.contenido {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  width: 100%;
+}
+
+/*el ancho utilizado más de una vez*/
+.anchomax {
+  width: 60%;
+  max-width: 1240px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+/*Video */
+#section-video {
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Aplicación de colores*/
+.colores-claros {
+  color: var(--claro2);
+}
+
+.colores-oscuros {
+  color: var(--oscuro3);
+}
+
+.ali-derecha {
+  text-align: right;
+}
+
+/*h1 ,titulo*/
+.section-h1 {
+  display: flex;
+  background-color: var(--claro10);
+  font-family: var(--tipo2);
+  font-size: 60px;
+  font-style: italic;
+  color: var(--claro5);
+  justify-content: space-around;
+  position: sticky;
+  margin: 0px 0 opx 10px 0px;
+  padding-top: 3rem;
+  letter-spacing: 1px;
+}
+
+/*Para poner en fila un contenedor*/
+.row {
+  display: flex;
+  flex-direction: row;
+  column-gap: 2%;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--claro2)
+}
+
+/*Obligar a estar en filas a article,noticias*/
+.row-noticias {
+  display: flex;
+  flex-direction: row;
+  column-gap: 5%;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0px 35px 10px 25px;
+  min-width: 90%;
+}
+
+/*Clase para configurar una imagen del header*/
+.header-receta {
+  background-image: url(../img/mesa.jpg);
+  position: relative;
+}
+
+/*Para volver redonda una imagen*/
+.imagen-redonda {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  /* Asegura que la imagen se recorte sin deformarse */
+  border-radius: 50%;
+  /* Esto hace que sea redonda */
+  border: 2px solid var(--oscuro1);
+  box-shadow: 0 4px 10px var(--oscuro3);
+  /* Sombra suave */
+}
+
+/*--------------------FIN NOTICIAS------------*/
+/*Empieza Contactos*/
+.derecha {
+  text-align: right;
+  background-color: var(--claro2);
+}
+
+/*Título de contactos*/
+.h2 {
+  text-align: center;
+  font-size: 25px;
+  font-family: var(--tipo2);
+}
+
+/* Contenedor que los alinea en fila en pantallas grandes */
+.row.contacto {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  /* Para que se acomoden en pantallas pequeñas */
+  margin-top: 20px;
+}
+
+/* Columna izquierda - info de contacto */
+.info-contacto {
+  flex: 1 1 300px;
+  text-align: center;
+  font-size: 30px;
+  font-style: italic;
+}
+
+/* Columna derecha - formulario */
+.formulario-contacto {
+  flex: 1 1 100px;
+  width: 80%;
+  margin-right: 80px;
+  font-family: var(--tipo2);
+  font-style: italic;
+  font-size: 20px;
+  font: bold;
+}
+
+/* Que el formulario no se desborde */
+.formulario-contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border: 4px solid var(--claro8);
+  width: 60%;
+  margin: 10px 15px 20px 15px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  background-color: #c0a2b1;
+}
+
+.menu-boton {
+  display: none;
+}
+
+#menu {
+  display: none;
+}
+
+.mitad {
+  width: 50%;
+  border: 1px solid var(--bordes2);
+  border-radius: 2%;
+  background-color: var(--oscuro4);
+}
+
+.anchomax2 {
+  width: 100%;
+  min-width: 1240px;
+  padding: 15x 0px 10px 5px;
+  margin-right: 10px;
+  margin-top: 15px;
+  font-family: var(--tipo2);
+  font-style: italic;
+  font-size: 20px;
+}
+
+/* Botón cerrar */
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  text-decoration: none;
+  font-size: 24px;
+  color: var(--oscuro3);
+}
+
+.mano-trans {
+  display: flex;
+  justify-items: end;
+  font-weight: 20px;
+}
+
+.politica {
+  display: flex;
+  width: 45%;
+  justify-content: center;
+  align-items: center;
+  background-color: none !important;
+  text-decoration: none !important;
+}
+
+/* Estilo del formulario */
+form input,
+form textarea {
+  padding: 10px;
+  margin-right: 0px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 20px;
+  border-left-style: dotted;
+}
+
+/*Configuración del área del formulario,cuadrito*/
+input[type="submit"] {
+  padding: 14px 24px;
+  background-color: var(--claro4);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* Cuando pasas el cursor */
+input[type="submit"]:hover {
+  background-color: #9d8d96;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px var(--sombras);
+}
+
+/* Cuando haces clic o usas el teclado */
+input[type="submit"]:focus,
+input[type="submit"]:active {
+  outline: none;
+  background-color: #9d8d96;
+  transform: scale(0.97);
+  box-shadow: 0 2px 8px var(--sombras);
+}
+
+/*Botón del formulario*/
+form button {
+  color: var(--oscuro3);
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/*Transition,fotón formulario*/
+form button:hover {
+  background-color: var(--trans1);
+}
+
+.imagen-top {
+  display: block;
+  margin: 30px auto;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/*Empieza el responsive adaptados para dispositivos con pantallas más pequeñas*/
+@media (max-width <=768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-menu ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .menu-boton {
+    display: flex;
+    /*también me valdría poner display: block*/
+    cursor: pointer;
+    /*con esta propiedad conseguimos que se muestre la manita al pasar por encima de la palabra menu*/
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+  }
+
+  nav #menu:checked+ul {
+    display: flex;
+    flex-direction: column;
+  }
+
+  html,
+  body {
+    font-size: 1.2rem;
+  }
+
+  @media (max-width: 768px) {
+    .row.contacto {
+      flex-direction: column;
+    }
+  }
+
+  .row {
+    flex-direction: column;
+    row-gap: 1rem;
+  }
+
+  article {
+    width: 100%;
+  }
+
+  .tercio {
+    width: 100%;
+    position: relative;
+  }
+
+  .medio {
+    width: 100%;
+  }
+
+  main {
+    width: 100%;
+  }
+
+  section {
+    width: 100%;
+  }
+
+  img a {
+    width: 100%;
+  }
+
+  .cinta img {
+    width: 100%;
+  }
+
+  .contenedor-articulos {
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  body>nav>header {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .row-noticias {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* responsive*/
+  @media (max-width: 1024px) {
+    nav ul.ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      text-decoration: none;
+    }
+/*--- MENÚ HAMBURGUESA --- */
+.menu-icon {
+  display: block;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Ocultamos el menú normal */
+.navegacion ul {
+  display: none;
+  flex-direction: column;
+  background-color: #222;
+  position: absolute;
+  top: 70px; /* ajusta según la altura de tu header */
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Cuando se active el checkbox (#menu-toggle), mostramos el menú */
+#menu-toggle:checked + .menu-icon + .navegacion ul {
+  display: flex;
+}
+
+/* Ajuste de separación entre elementos */
+.navegacion ul li {
+  margin: 1rem 0;
+}
+
+/* Se aplica a header*/
+header {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+    .row {
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .logo {
+      width: 120px;
+    }
+
+    .h2 {
+      font-size: 1.6rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+      font-size: 1rem;
+    }
+
+    input[type="submit"] {
+      font-size: 1rem;
+      padding: 10px;
+    }
+
+    nav ul.ul {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    header {
+      padding: 15px 10px;
+    }
+
+    main {
+      padding: 15px;
+    }
+
+    .h2 {
+      font-size: 1.4rem;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+    }
+  }
+
+  /* Responsive ajustes para tablets y móviles */
+  @media (max-width: 1024px) {
+    nav ul.ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .row {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .logo {
+      width: 120px;
+    }
+
+    .h2 {
+      font-size: 1.6rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+      font-size: 1rem;
+    }
+
+    input[type="submit"] {
+      font-size: 1rem;
+      padding: 10px;
+    }
+
+    nav ul.ul {
+      gap: 8px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    header {
+      padding: 15px 10px;
+    }
+
+    main {
+      padding: 15px;
+    }
+
+    .h2 {
+      font-size: 1.4rem;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+    }
+  }
+
+  /* Animación de entrada */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+  }
+}

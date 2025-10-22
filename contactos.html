@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<!--Cabecera-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<!--Cuerpo de la página-->
+
+<body>
+    <!--Etiqueta semántica-->
+    <header>
+        <!--Logo de la página que se repite en todas las páginas-->
+        <img src="img/logo-trans.png" alt="Logotipo del restaurante" class="logo">
+
+        <!-- Etiqueta semántica para indicar que es un menú de navegación-->
+        <nav>
+            <ul class="ul">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="recetas.html">Recetas</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="utensilios.html">Utensilios</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="row contacto">
+                <div class="info-contacto">
+                    <p><a href="https://maps.app.goo.gl/ziywhGM48V13CSYK7" target="_blank">Plaza Garellano, Número 14,
+                            bajo.</a></p>
+                    <p><a href="tel:+349442356300">Teléfono: +34 944 235 6300</a></p>
+                    <p><a href="mailto:into@micorreo.com">into@micorreo.com</a></p>
+                </div>
+
+                <div class="formulario-contacto">
+                    <form action="mailto:tucorreo@dominio.com" method="post">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" name="nombre" id="nombre" placeholder="María">
+
+                        <label for="apellidos">Apellidos:</label>
+                        <input type="text" name="apellidos" id="apellidos" placeholder="Aguirre">
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" name="email" id="email" placeholder="@miemail.com">
+
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" name="telefono" id="telefono" placeholder="666666666">
+
+                        <p>¿Te ha gustado el sitio web?</p>
+
+                        <label for="mensaje">Tu mensaje:</label>
+                        <textarea name="mensaje" id="mensaje" cols="50" rows="10"></textarea>
+
+                        <label>
+                            <input type="checkbox" name="aceptacion" id="aceptacion" required>
+                            Acepto la política de privacidad
+                        </label>
+
+                        <input type="submit" value="Enviar formulario">
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="politica Sobre">
+        <img>
+        <section>
+            <nav>
+                <ul class="política">
+                    <li><a href="#">Política de cookies</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+            </nav>
+        </section>
+    </footer>
+</body>
+
+</html>
